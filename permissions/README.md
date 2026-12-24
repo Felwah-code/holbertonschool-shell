@@ -10,3 +10,4 @@
 9-John_Doe: Sets the permissions of hello to rwxr-x-wx.
 10-mirror_permissions: Sets the mode of hello to match the mode of olleh.
 11-directories_permissions: Adds execute permission to all subdirectories for owner, group, and others.
+12-directory_permissions: Creates my_dir with permissions 751.
