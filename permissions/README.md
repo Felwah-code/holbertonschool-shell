@@ -7,3 +7,4 @@
 6-multiple_permissions: Adds execute permission to owner and group, and read permission to others.
 7-everybody: Adds execute permission to the owner, group, and others.
 8-James_Bond: Sets no permissions for owner and group, and full permissions for others.
+9-John_Doe: Sets the permissions of hello to rwxr-x-wx.
