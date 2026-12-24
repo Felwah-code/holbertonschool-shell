@@ -9,3 +9,4 @@
 8-James_Bond: Sets no permissions for owner and group, and full permissions for others.
 9-John_Doe: Sets the permissions of hello to rwxr-x-wx.
 10-mirror_permissions: Sets the mode of hello to match the mode of olleh.
+11-directories_permissions: Adds execute permission to all subdirectories for owner, group, and others.
