@@ -9,3 +9,4 @@
 8-true_knowledge: Adds 128 to the value stored in the TRUEKNOWLEDGE environment variable.
 9-divide_and_rule: Divides the value of POWER by the value of DIVIDE.
 10-love_exponent_breath: Displays BREATH raised to the power of LOVE.
+11-binary_to_decimal: Converts a binary number stored in BINARY to decimal.
