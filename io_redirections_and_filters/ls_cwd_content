@@ -1,0 +1,15 @@
+total 52
+drwxr-xr-x. 2 root root 4096 Dec 24 16:43 .
+drwxr-xr-x. 6 root root 4096 Dec 24 16:27 ..
+-rwxr--r--. 1 root root   33 Dec 24 16:17 0-hello_world
+-rwxr--r--. 1 root root   28 Dec 24 16:22 1-confused_smiley
+-rwxr--r--. 1 root root   28 Dec 24 16:25 2-hellofile
+-rwxr--r--. 1 root root   39 Dec 24 16:29 3-twofiles
+-rwxr--r--. 1 root root   35 Dec 24 16:31 4-lastlines
+-rwxr--r--. 1 root root   35 Dec 24 16:34 5-firstlines
+-rwxr--r--. 1 root root   40 Dec 24 16:36 6-third_line
+-rwxr--r--. 1 root root   93 Dec 24 16:41 7-file
+-rwxr--r--. 1 root root   36 Dec 24 16:43 8-cwd_state
+-rw-r--r--. 1 root root  476 Dec 24 16:42 README.md
+-rw-r--r--. 1 root root   12 Dec 24 16:41 \*\\'"Best School"\'\\*$\?\*\*\*\*\*:)
+-rw-r--r--. 1 root root    0 Dec 24 16:43 ls_cwd_content
